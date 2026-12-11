@@ -1,9 +1,12 @@
 {
-  "name": "taller-lopez",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "node --check server.js",
-    "start": "node server.js"
-  }
+    "name":  "taller-lopez",
+    "version":  "1.0.0",
+    "private":  true,
+    "scripts":  {
+                    "build":  "node --check server.js",
+                    "start":  "node server.js"
+                },
+    "dependencies":  {
+                         "pg":  "^8.13.0"
+                     }
 }
